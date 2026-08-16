@@ -1,3 +1,5 @@
+
+
 # LED遥光控制
 
 ## 项目支持
@@ -15,3 +17,5 @@
 ## 微信小程序功能
 
 开关控制麒麟版上的硬件。
+
+使用前需将 `pages/index/index.js` 中的 `apikey` 和 `deviceid` 替换为自己的 OneNET 应用密钥和设备 ID。
